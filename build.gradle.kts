@@ -57,6 +57,7 @@ tasks.withType<JavaCompile>().configureEach {
 tasks.processResources {
     val modMetadata = mapOf(
         "version" to project.version.toString(),
+        "mc_line" to project.property("mc_line") as String,
         "minecraft_dependency_version" to project.property("minecraft_dependency_version") as String,
         "fabric_loader_version" to project.property("fabric_loader_version") as String,
         "create_fabric_version_range" to project.property("create_fabric_version_range") as String,
