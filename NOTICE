@@ -15,11 +15,8 @@ Nature of the modifications:
   - retargeted from the Create mod to Create Fly (package com.zurrtum.create)
   - block and item registration moved into Create Fly's create_plugin
     early-registration entrypoint
-  - block entity serialization migrated to the ValueInput/ValueOutput API
-  - block entity rendering migrated to the Minecraft 26.1 render-state model
-  - data pack directories renamed to their 1.21.2+ singular forms
   - recipes updated for renamed conventional tags and removed Create items
-  - ported from the Forge loader to Fabric
+  - ported from the NeoForge loader to Fabric
 
 This is an UNOFFICIAL port. It is not endorsed by or affiliated with the
 original authors. Please report problems with the port to this repository,
