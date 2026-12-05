@@ -23,7 +23,8 @@ original authors. Please report problems with the port to this repository,
 not to the upstream project.
 
 The ladder hoop textures for the andesite and brass variants were redrawn
-for this port from this mod's own copper hoop artwork.
+for this port by recolouring this mod's copper hoop texture, which is
+Create's (see Licence below).
 
 Upstream credits
 ----------------
@@ -37,3 +38,39 @@ Licence
 The original work is licensed under the GNU General Public License v3.0 or later (GPL-3.0-or-later).
 This modified version is distributed under the same licence. The full text
 accompanies this file as LICENSE.
+
+Some assets are the same as, or are edited from, assets of other works, and
+those parts stay under those works' terms; the GPL does not cover them.
+
+From Create (https://github.com/Creators-of-Create/Create), whose assets are
+All Rights Reserved by The Create Team / The Creators of Create (Create's
+licence, shipped in Create Fly as licenses/Create-LICENSE), under
+assets/bellsandwhistles/:
+- the texture textures/block/ornate_iron_trapdoor/block_front.png, the same
+  image as Create's palettes/ornate_iron_window texture (flipped);
+- the texture textures/block/metal_rails/ladder_copper_hoop.png, the same
+  image as Create's copper ladder hoop texture in Create Fly's built-in legacy
+  copper resource pack;
+- textures edited from Create's textures (recoloured, or built with parts of
+  Create's textures): the andesite and brass ladder hoops
+  (textures/block/metal_rails/ladder_andesite_hoop.png and
+  ladder_brass_hoop.png, Create's copper ladder hoop recoloured), the grab
+  rails and bogie steps (textures/block/metal_rails/hand_rails_*.png and
+  bogie_steps_*.png, parts of Create's andesite, brass and copper ladder
+  textures), the metro door side
+  (textures/block/metro/door/metro_door_side.png, Create's andesite door side
+  recoloured) and the polished stone cowcatchers
+  (textures/block/cowcatchers/polished_*_cowcatcher.png, built with parts of
+  Create's polished cut stone textures);
+- the block models of the metro panel, metro trapdoor, metro window and
+  ornate iron trapdoor (models/block/metro/panel/,
+  models/block/metro/trapdoor/, models/block/metro/window/ and
+  models/block/ornate_iron_trapdoor/), the same as Create's train trapdoor
+  models, and the grab rails and bogie steps models
+  (models/block/*_grab_rails.json and models/block/*_bogie_steps.json), which
+  hold elements of Create's ladder model (the same boxes with the same texture
+  coordinates).
+
+From Minecraft: assets/bellsandwhistles/textures/block/train_platform.png
+holds parts of Minecraft's smooth_stone texture, and those parts remain the
+property of Mojang Studios.
