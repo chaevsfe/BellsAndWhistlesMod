@@ -70,9 +70,13 @@ assets/bellsandwhistles/:
   (textures/block/cowcatcher.png, built with parts of Create's girder
   texture), the andesite cowcatcher
   (textures/block/cowcatchers/andesite_cowcatcher.png, built with parts of
-  Create's andesite block texture) and the polished stone cowcatchers
+  Create's andesite block texture), the brass cowcatcher
+  (textures/block/cowcatchers/brass_cowcatcher.png, built with parts of
+  Create's brass block texture) and the polished stone cowcatchers
   (textures/block/cowcatchers/polished_*_cowcatcher.png, built with parts of
   Create's polished cut stone textures);
+- this port's mod icon (icon.png), a render of the brass pilot, which shows
+  the Create parts of the brass cowcatcher texture;
 - the block models of the metro panel, metro trapdoor, metro window and
   ornate iron trapdoor (models/block/metro/panel/,
   models/block/metro/trapdoor/, models/block/metro/window/ and
