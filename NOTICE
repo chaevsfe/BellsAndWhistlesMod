@@ -59,7 +59,9 @@ assets/bellsandwhistles/:
   bogie_steps_*.png, parts of Create's andesite, brass and copper ladder
   textures), the metro door side
   (textures/block/metro/door/metro_door_side.png, Create's andesite door side
-  recoloured) and the polished stone cowcatchers
+  recoloured), the andesite cowcatcher
+  (textures/block/cowcatchers/andesite_cowcatcher.png, built with parts of
+  Create's andesite block texture) and the polished stone cowcatchers
   (textures/block/cowcatchers/polished_*_cowcatcher.png, built with parts of
   Create's polished cut stone textures);
 - the block models of the metro panel, metro trapdoor, metro window and
