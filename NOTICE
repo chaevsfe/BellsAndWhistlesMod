@@ -60,7 +60,15 @@ assets/bellsandwhistles/:
   steps_*.png and step_*.png, parts of Create's andesite, brass and copper
   ladder textures), the metro door side
   (textures/block/metro/door/metro_door_side.png, Create's andesite door side
-  recoloured), the andesite cowcatcher
+  recoloured), the folding and sliding metro door, metro window and metro
+  trapdoor textures (textures/block/folding_metro_door_top.png,
+  textures/block/metro/door/*_metro_door_*.png,
+  textures/block/metro/metro_window.png and metro_trapdoor.png, built with
+  recoloured parts of Create's andesite door textures), the ornate iron
+  trapdoor side (textures/block/ornate_iron_trapdoor/block_side.png, built
+  with parts of Create's ornate iron window textures), the metal cowcatcher
+  (textures/block/cowcatcher.png, built with parts of Create's girder
+  texture), the andesite cowcatcher
   (textures/block/cowcatchers/andesite_cowcatcher.png, built with parts of
   Create's andesite block texture) and the polished stone cowcatchers
   (textures/block/cowcatchers/polished_*_cowcatcher.png, built with parts of
