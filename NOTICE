@@ -55,9 +55,10 @@ assets/bellsandwhistles/:
   Create's textures): the andesite and brass ladder hoops
   (textures/block/metal_rails/ladder_andesite_hoop.png and
   ladder_brass_hoop.png, Create's copper ladder hoop recoloured), the grab
-  rails and bogie steps (textures/block/metal_rails/hand_rails_*.png and
-  bogie_steps_*.png, parts of Create's andesite, brass and copper ladder
-  textures), the metro door side
+  rails, bogie steps and door steps
+  (textures/block/metal_rails/hand_rails_*.png, bogie_steps_*.png,
+  steps_*.png and step_*.png, parts of Create's andesite, brass and copper
+  ladder textures), the metro door side
   (textures/block/metro/door/metro_door_side.png, Create's andesite door side
   recoloured), the andesite cowcatcher
   (textures/block/cowcatchers/andesite_cowcatcher.png, built with parts of
