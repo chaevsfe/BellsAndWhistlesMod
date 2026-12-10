@@ -64,7 +64,9 @@ assets/bellsandwhistles/:
   trapdoor textures (textures/block/folding_metro_door_top.png,
   textures/block/metro/door/*_metro_door_*.png,
   textures/block/metro/metro_window.png and metro_trapdoor.png, built with
-  recoloured parts of Create's andesite door textures), the ornate iron
+  recoloured parts of Create's andesite door textures), the sliding metro
+  door item (textures/item/sliding_metro_door.png, built with parts of
+  Create's door item textures), the ornate iron
   trapdoor side (textures/block/ornate_iron_trapdoor/block_side.png, built
   with parts of Create's ornate iron window textures), the metal cowcatcher
   (textures/block/cowcatcher.png, built with parts of Create's girder
