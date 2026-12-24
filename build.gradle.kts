@@ -83,6 +83,7 @@ val allowedJarPrefixes = listOf(
     "assets/bellsandwhistles/",
     "data/bellsandwhistles/",
     "data/minecraft/tags/",
+    "data/fabric/tags/",
     "META-INF/",
     "LICENSE",
     "NOTICE",
