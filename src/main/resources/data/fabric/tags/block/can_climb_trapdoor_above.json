@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "bellsandwhistles:andesite_grab_rails",
+    "bellsandwhistles:brass_grab_rails",
+    "bellsandwhistles:copper_grab_rails",
+    "bellsandwhistles:andesite_bogie_steps",
+    "bellsandwhistles:brass_bogie_steps",
+    "bellsandwhistles:copper_bogie_steps",
+    "bellsandwhistles:andesite_door_step",
+    "bellsandwhistles:brass_door_step",
+    "bellsandwhistles:copper_door_step"
+  ]
+}
