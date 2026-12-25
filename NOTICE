@@ -47,7 +47,8 @@ All Rights Reserved by The Create Team / The Creators of Create (Create's
 licence, shipped in Create Fly as licenses/Create-LICENSE), under
 assets/bellsandwhistles/:
 - the texture textures/block/ornate_iron_trapdoor/block_front.png, the same
-  image as Create's palettes/ornate_iron_window texture (flipped);
+  image as Create's palettes/ornate_iron_window texture (flipped, with two
+  see-through pixels made solid);
 - the texture textures/block/metal_rails/ladder_copper_hoop.png, the same
   image as Create's copper ladder hoop texture in Create Fly's built-in legacy
   copper resource pack;
